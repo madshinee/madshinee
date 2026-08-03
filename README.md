@@ -13,10 +13,9 @@
 ```python
 class MAD:
     alias      = "madshinee"
-    location   = "Sénégal"
-    major      = "Comp Sci Engineering (Bac+4)"
-    focus      = ["Cybersecurity", "SOC", "Pentest", "OSINT", "AI/ML"]
-    motto      = "Cybersecurity is only truly learned by doing."
+    location   = "Hearth"
+    major      = "CS Engineering"
+    focus      = ["Cybersecurity", "AI/ML"]
 ```
 
 ---
@@ -80,19 +79,20 @@ class MAD:
 
 ---
 
-## Certifications & Badges
+## Certifs
 
-| Certification | Issuer |
-|---------------|-----------|
-| ISO 27001 Lead Auditor | Mastermind Assurance |
-| CAPC | Certiprof |
-| CyberOps Associate | Cisco |
-| DevNet Associate | Cisco |
-| CEH | Cisco |
-| CCNA | Cisco |
-| Cybersecurity Essentials | Cisco |
-| Python Essentials 1 | OpenEDG |
-| English for IT 2 | OpenEDG |
+| Certification |
+|---------------|
+| CCNP |
+| ISO 27001 Lead Auditor |
+| CAPC |
+| CyberOps Associate |
+| DevNet Associate |
+| CEH |
+| CCNA |
+| Cybersecurity Essentials |
+| Python Essentials 1 |
+| English for IT 2 |
 
 ---
 
